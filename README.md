@@ -1,26 +1,78 @@
-# hifiveハンズオン資料
+<style>
+  * {
+    box-sizing: border-box;
+  }
 
-こちらはWeb業務システム用HTML5フレームワークであるhifiveのハンズオン資料置き場です。
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffd6e7, #ffeef5, #ffc2dd);
+    font-family: 'Segoe UI', sans-serif;
+    padding: 20px;
+  }
 
-[hifive - HTML5企業Webシステムのための開発プラットフォーム - hifive](http://www.htmlhifive.com/)
+  .card {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px 20px;
+    border-radius: 28px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(255, 105, 180, 0.2);
+  }
 
-このハンズオンではhifiveとGit/GitHubの使い方が習得できます。
+  h1 {
+    color: #ff4f93;
+  }
 
-## 前提条件
+  p {
+    color: #bd477c;
+    font-size: 18px;
+  }
 
-まず以下の作業が完了していることとします。
+  button {
+    background: #ff69a6;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 12px #ffc0d9;
+    transition: 0.2s;
+  }
 
-- GitHubのアカウントがある
-- Gitコマンドがインストールされている
-- GitHubに公開鍵を設定してある
-- 適当なプログラミングエディタがある
+  button:hover {
+    transform: scale(1.06);
+    background: #ff4f93;
+  }
 
-まだ作業していない方は[環境構築のためのドキュメント](./9.md)を参考にしてください。
+  #messages {
+    display: none;
+    margin-top: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+    background: #fff0f7;
+    border-radius: 15px;
+  }
 
-## 作業開始
+  .sorry {
+    color: #e84393;
+    font-size: 17px;
+    padding: 7px;
+    border-bottom: 1px dashed #ffc4df;
+  }
 
-まずは[リポジトリを作成しよう](./1.md)から進めてください。
-
-## LICENSE
-
-MIT License.
+  .heart {
+    font-size: 25px;
+    margin: 10px;
+  }
+</style><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorryyy na dukarrrr 🐷</title></head><body>
