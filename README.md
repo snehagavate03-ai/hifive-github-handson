@@ -76,3 +76,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sorryyy na dukarrrr 🐷</title></head><body>
+<div class="card">
+  <div class="heart">🎀 💗 🐷 💗 🎀</div>h1>Ek chotu sa surprise! 🥺</h1><script>
+  function openSurprise() {
+    const box = document.getElementById("messages");
+
+    box.style.display = "block";
+    box.innerHTML = "";
+
+    for (let i = 1; i <= 100; i++) {
+      const message = document.createElement("div");
+      message.className = "sorry";
+      message.innerText =
+        "🙉🐷 Sorryyy na dukarrrr...!! 🙉🐷";
+      box.appendChild(message);
+    }
+
+    document.querySelector("h1").innerText =
+      "Aata maaf kar naaa 😭💗";
+
+    document.querySelector("p").innerText =
+      "100 vela sorry! 🥺🎀";
+  }
+</script>
